@@ -16,6 +16,9 @@
     Newest entry first. When you add an entry:
     1. Give it a new, unique id. Never change the id of a published entry.
     2. Set the feed <updated> above to the <updated> of the newest entry.
+    3. Put the entry HTML in <content type="html"><![CDATA[ ... ]]></content>.
+       Do not use type="xhtml": XHTML elements make browsers render the
+       feed as a page and not show the XML tree.
     Categories: project, career, site.
   -->
 
@@ -27,15 +30,13 @@
     <updated>2026-10-21T22:49:57+02:00</updated>
     <category term="site" label="Site"/>
     <summary>The theme switcher has a System option, the contact cards get a ring after "Get in Touch", and a GitHub link is next to the other social links.</summary>
-    <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">
-        <ul>
-          <li>The theme switcher now has three options: Light, Dark and System. In System mode, the page follows the colour scheme of your operating system. (<a href="https://github.com/lobner/lobner.github.io/pull/22">#22</a>)</li>
-          <li>When you click "Get in Touch", a ring now shows around each contact card. (<a href="https://github.com/lobner/lobner.github.io/pull/24">#24</a>)</li>
-          <li>A link to my GitHub profile is now next to the LinkedIn, Facebook and X links. (<a href="https://github.com/lobner/lobner.github.io/pull/26">#26</a>)</li>
-        </ul>
-      </div>
-    </content>
+    <content type="html"><![CDATA[
+      <ul>
+        <li>The theme switcher now has three options: Light, Dark and System. In System mode, the page follows the colour scheme of your operating system. (<a href="https://github.com/lobner/lobner.github.io/pull/22">#22</a>)</li>
+        <li>When you click "Get in Touch", a ring now shows around each contact card. (<a href="https://github.com/lobner/lobner.github.io/pull/24">#24</a>)</li>
+        <li>A link to my GitHub profile is now next to the LinkedIn, Facebook and X links. (<a href="https://github.com/lobner/lobner.github.io/pull/26">#26</a>)</li>
+      </ul>
+    ]]></content>
   </entry>
 
   <entry>
@@ -46,12 +47,10 @@
     <updated>2026-10-21T22:49:06+02:00</updated>
     <category term="career" label="Career"/>
     <summary>The BiQ entry in the Experience section now has an Expand button with details about my work.</summary>
-    <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">
-        <p>The BiQ entry in the Experience section now has an Expand button. It shows details about my work on backend systems, SQL Server data models, KYC/AML compliance engines, APIs and graph algorithms for forensic investigations.</p>
-        <p>The About section now says 15+ years of professional experience. (<a href="https://github.com/lobner/lobner.github.io/pull/25">#25</a>)</p>
-      </div>
-    </content>
+    <content type="html"><![CDATA[
+      <p>The BiQ entry in the Experience section now has an Expand button. It shows details about my work on backend systems, SQL Server data models, KYC/AML compliance engines, APIs and graph algorithms for forensic investigations.</p>
+      <p>The About section now says 15+ years of professional experience. (<a href="https://github.com/lobner/lobner.github.io/pull/25">#25</a>)</p>
+    ]]></content>
   </entry>
 
   <entry>
@@ -62,12 +61,10 @@
     <updated>2026-05-16T15:03:41+02:00</updated>
     <category term="project" label="Projects"/>
     <summary>status.lobner.dk shows uptime and response times for my own sites and the BiQ services I work on.</summary>
-    <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">
-        <p><a href="https://status.lobner.dk/">status.lobner.dk</a> shows uptime and response times for my own sites and the BiQ services I work on.</p>
-        <p><a href="https://upptime.js.org/">Upptime</a> runs the checks with GitHub Actions. The history is in the <a href="https://github.com/lobner/status">lobner/status</a> repository.</p>
-      </div>
-    </content>
+    <content type="html"><![CDATA[
+      <p><a href="https://status.lobner.dk/">status.lobner.dk</a> shows uptime and response times for my own sites and the BiQ services I work on.</p>
+      <p><a href="https://upptime.js.org/">Upptime</a> runs the checks with GitHub Actions. The history is in the <a href="https://github.com/lobner/status">lobner/status</a> repository.</p>
+    ]]></content>
   </entry>
 
   <entry>
@@ -78,12 +75,10 @@
     <updated>2026-05-16T14:33:29+02:00</updated>
     <category term="project" label="Projects"/>
     <summary>cpr.lobner.dk lists the possible CPR numbers for a birth date and validates a full CPR number. All logic runs in your browser.</summary>
-    <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">
-        <p><a href="https://cpr.lobner.dk/">cpr.lobner.dk</a> lists the CPR numbers that are possible for a birth date. Type the date as DDMMYY. The page shows the numbers that pass the modulus 11 check. You can filter by century and gender.</p>
-        <p>Type all ten digits to validate a CPR number. All logic runs in your browser, so no CPR number goes over the network.</p>
-      </div>
-    </content>
+    <content type="html"><![CDATA[
+      <p><a href="https://cpr.lobner.dk/">cpr.lobner.dk</a> lists the CPR numbers that are possible for a birth date. Type the date as DDMMYY. The page shows the numbers that pass the modulus 11 check. You can filter by century and gender.</p>
+      <p>Type all ten digits to validate a CPR number. All logic runs in your browser, so no CPR number goes over the network.</p>
+    ]]></content>
   </entry>
 
   <entry>
@@ -94,12 +89,10 @@
     <updated>2026-04-28T16:06:08+02:00</updated>
     <category term="project" label="Projects"/>
     <summary>ip.lobner.dk returns your public IP address as plain text.</summary>
-    <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">
-        <p><a href="https://ip.lobner.dk/">ip.lobner.dk</a> returns your public IP address as plain text. It is useful in scripts and on the command line:</p>
-        <pre><code>curl https://ip.lobner.dk</code></pre>
-      </div>
-    </content>
+    <content type="html"><![CDATA[
+      <p><a href="https://ip.lobner.dk/">ip.lobner.dk</a> returns your public IP address as plain text. It is useful in scripts and on the command line:</p>
+      <pre><code>curl https://ip.lobner.dk</code></pre>
+    ]]></content>
   </entry>
 
   <entry>
@@ -110,11 +103,9 @@
     <updated>2026-03-15T16:31:20+01:00</updated>
     <category term="site" label="Site"/>
     <summary>The site has a new design, with light and dark mode and a profile picture.</summary>
-    <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">
-        <p>The site has a new design. It has sections for About, Experience, Skills and Contact, light and dark mode, and a profile picture.</p>
-      </div>
-    </content>
+    <content type="html"><![CDATA[
+      <p>The site has a new design. It has sections for About, Experience, Skills and Contact, light and dark mode, and a profile picture.</p>
+    ]]></content>
   </entry>
 
   <entry>
@@ -125,10 +116,8 @@
     <updated>2026-03-01T11:53:41+01:00</updated>
     <category term="site" label="Site"/>
     <summary>My personal site is now live at lobner.dk.</summary>
-    <content type="xhtml">
-      <div xmlns="http://www.w3.org/1999/xhtml">
-        <p>My personal site is now live at <a href="https://lobner.dk/">lobner.dk</a>. It runs on GitHub Pages.</p>
-      </div>
-    </content>
+    <content type="html"><![CDATA[
+      <p>My personal site is now live at <a href="https://lobner.dk/">lobner.dk</a>. It runs on GitHub Pages.</p>
+    ]]></content>
   </entry>
 </feed>
