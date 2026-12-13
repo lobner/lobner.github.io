@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet type="text/css" href="feed.css"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>Løbner.dk</title>
-  <subtitle>Projects, career updates and site changes from Søren Løbner.</subtitle>
+  <subtitle type="xhtml">
+    <div xmlns="http://www.w3.org/1999/xhtml">Projects, career updates and site changes from <a href="https://lobner.dk/">Søren Løbner</a>.</div>
+  </subtitle>
   <link rel="self" type="application/atom+xml" href="https://lobner.dk/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://lobner.dk/"/>
   <id>tag:lobner.dk,2026:feed</id>
@@ -16,6 +19,9 @@
     Newest entry first. When you add an entry:
     1. Give it a new, unique id. Never change the id of a published entry.
     2. Set the feed <updated> above to the <updated> of the newest entry.
+    3. Put the entry HTML in <content type="xhtml">, inside a
+       <div xmlns="http://www.w3.org/1999/xhtml">. feed.css styles it when
+       a browser opens the feed. Feed readers ignore feed.css.
     Categories: project, career, site.
   -->
 
@@ -60,7 +66,7 @@
     <id>tag:lobner.dk,2026-05-16:status</id>
     <published>2026-05-16T15:03:41+02:00</published>
     <updated>2026-05-16T15:03:41+02:00</updated>
-    <category term="project" label="Projects"/>
+    <category term="project" label="Project"/>
     <summary>status.lobner.dk shows uptime and response times for my own sites and the BiQ services I work on.</summary>
     <content type="xhtml">
       <div xmlns="http://www.w3.org/1999/xhtml">
@@ -76,7 +82,7 @@
     <id>tag:lobner.dk,2026-05-16:cpr</id>
     <published>2026-05-16T14:33:29+02:00</published>
     <updated>2026-05-16T14:33:29+02:00</updated>
-    <category term="project" label="Projects"/>
+    <category term="project" label="Project"/>
     <summary>cpr.lobner.dk lists the possible CPR numbers for a birth date and validates a full CPR number. All logic runs in your browser.</summary>
     <content type="xhtml">
       <div xmlns="http://www.w3.org/1999/xhtml">
@@ -92,7 +98,7 @@
     <id>tag:lobner.dk,2026-04-28:ip</id>
     <published>2026-04-28T16:06:08+02:00</published>
     <updated>2026-04-28T16:06:08+02:00</updated>
-    <category term="project" label="Projects"/>
+    <category term="project" label="Project"/>
     <summary>ip.lobner.dk returns your public IP address as plain text.</summary>
     <content type="xhtml">
       <div xmlns="http://www.w3.org/1999/xhtml">

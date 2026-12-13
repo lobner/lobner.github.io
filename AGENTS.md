@@ -14,7 +14,8 @@ Hosted on **GitHub Pages** with a custom domain (`lobner.dk`).
 | `index.html` | All page markup — one file, multiple sections |
 | `style.css` | Responsive stylesheet with dark/light mode support |
 | `app.js` | Vanilla JS: smooth scroll, sticky nav, theme toggle, scroll animations |
-| `feed.xml` | Hand-written Atom feed - projects, career updates and notable site changes. Newest entry first. When you add an entry, give it a new `id` and set the feed `<updated>` to the newest entry. |
+| `feed.xml` | Hand-written Atom feed - projects, career updates and notable site changes. Newest entry first. When you add an entry, give it a new `id` and set the feed `<updated>` to the newest entry. Put entry HTML in `<content type="xhtml">`. |
+| `feed.css` | Stylesheet for `feed.xml` when a browser opens it. Uses the same colours and fonts as `style.css`. Feed readers ignore it. |
 | `assets/` | Static assets (profile image, favicons) |
 | `CNAME` | Custom domain: `lobner.dk` |
 | `skills/` | Agent skill definitions (see [Skills](#skills)) |
